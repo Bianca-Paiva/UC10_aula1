@@ -1,6 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Text.Json.Serialization;
+using UC10_aula1.Enum;
 
 namespace UC10_aula1.Model
 {
@@ -39,6 +40,7 @@ namespace UC10_aula1.Model
 
         [ForeignKey(nameof(UsuarioId))]
         [JsonIgnore]
+        public TipoEndereco TipoEndereco { get; set; }
         public Usuario Usuario { get; set; } = null;
     }
 }
